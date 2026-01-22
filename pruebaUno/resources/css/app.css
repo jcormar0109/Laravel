@@ -1,0 +1,226 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fuente y fondo general */
+body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(135deg, #eef2f7, #dfe7f3);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1f2933;
+}
+
+/* Contenedor principal (slot) */
+body > * {
+    background-color: #ffffff;
+    padding: 2.5rem 3rem;
+    border-radius: 14px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    max-width: 480px;
+    width: 100%;
+    text-align: center;
+}
+
+/* Párrafos */
+p {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    color: #111827;
+}
+
+/* Links como botones */
+a {
+    display: block;
+    text-decoration: none;
+    background-color: #2563eb;
+    color: #ffffff;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    font-weight: 500;
+    margin-bottom: 0.75rem;
+    transition: all 0.25s ease;
+}
+
+/* Hover */
+a:hover {
+    background-color: #1e40af;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3);
+}
+
+/* Último link sin margen extra */
+a:last-child {
+    margin-bottom: 0;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    body > * {
+        padding: 2rem 1.5rem;
+    }
+
+    p {
+        font-size: 1.4rem;
+    }
+}
+/* ALERTA DE ÉXITO */
+.alert-success {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    margin-bottom: 2rem;
+    border-left: 4px solid #22c55e; /* Verde éxito */
+    background-color: #ecfdf5;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    max-width: 480px;
+    width: 100%;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+/* Ícono dentro de la alerta */
+.alert-success svg:first-child {
+    width: 24px;
+    height: 24px;
+    color: #16a34a;
+    flex-shrink: 0;
+}
+
+/* Contenido de la alerta */
+.alert-success div {
+    flex: 1;
+    text-align: left;
+}
+
+.alert-success div p:first-child {
+    font-weight: 600;
+    color: #166534;
+    font-size: 1.2rem;
+}
+
+.alert-success div p:last-child {
+    color: #166534;
+    font-size: 1rem;
+    margin-top: 0.25rem;
+}
+
+/* Botón de cerrar */
+.alert-success button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.25rem;
+    color: #16a34a;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.alert-success button:hover {
+    color: #166534;
+    transform: scale(1.1);
+}
+
+/* Efecto hover en toda la alerta (opcional) */
+.alert-success:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .alert-success {
+        padding: 0.75rem 1rem;
+    }
+
+    .alert-success div p:first-child {
+        font-size: 1rem;
+    }
+
+    .alert-success div p:last-child {
+        font-size: 0.875rem;
+    }
+}
+/* ALERTA DE ERROR */
+.alert-error {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    margin-bottom: 2rem;
+    border-left: 4px solid #dc2626;
+    background-color: #fef2f2;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    max-width: 480px;
+    width: 100%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Ícono */
+.alert-error svg:first-child {
+    width: 24px;
+    height: 24px;
+    color: #dc2626;
+    flex-shrink: 0;
+}
+
+/* Contenido */
+.alert-error .alert-content {
+    flex: 1;
+    text-align: left;
+}
+
+.alert-error .alert-title {
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #991b1b;
+}
+
+.alert-error .alert-message {
+    margin-top: 0.25rem;
+    font-size: 1rem;
+    color: #7f1d1d;
+}
+
+/* Botón cerrar */
+.alert-error button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #dc2626;
+    padding: 0.25rem;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.alert-error button:hover {
+    color: #991b1b;
+    transform: scale(1.1);
+}
+
+/* Hover general */
+.alert-error:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .alert-error {
+        padding: 0.75rem 1rem;
+    }
+
+    .alert-error .alert-title {
+        font-size: 1rem;
+    }
+
+    .alert-error .alert-message {
+        font-size: 0.875rem;
+    }
+}
